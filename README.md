@@ -1,9 +1,19 @@
-# Foundation 29 of February projects overview
+# Foundation 29
 
-Hi there! Nice to have you here.
+[Fundación 29 de Febrero](https://foundation29.org) — nonprofit. We use AI so people with rare and complex conditions are not left behind.
 
-This repo is intended to serve as index for all the other repositories you will find in this organization profile. If you have any question about specific repositories, simply open an Issue in the indended place. For general questions, you can always open issues here and we will answer them as they come.
+**Web:** [foundation29.org](https://foundation29.org) · **Contact:** info@foundation29.org
 
-There is a wide mix of repositories here, from internal developments to forks of external efforts that we use and cite and occasionally create pull requests to help push them.
+## Tools (all free)
 
-This file will be updated as we keep including more and more tools.
+| Product | What it is | Link |
+|---------|------------|------|
+| **DxGPT** | Differential diagnosis from symptoms and images | [dxgpt.app](https://dxgpt.app) |
+| **Nav29** | Patient record and companion — history stays yours | [nav29.org](https://nav29.org) |
+| **TrialGPT** | Match patients to clinical trials | [trialgpt.app](https://trialgpt.app) |
+
+## This organization
+
+GitHub profile for Foundation 29. You will find public product repos here, plus older experiments and forks we use or cite.
+
+This file is **not** a catalogue of every repository. Questions about a product → open an issue on **that** repo. General questions: [info@foundation29.org](mailto:info@foundation29.org).
