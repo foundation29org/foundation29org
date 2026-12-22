@@ -1,4 +1,5 @@
 <!-- agents-md:begin overview -->
+
 # foundation29org
 
 > 🌍 Foundation 29: AI for rare and complex conditions — DxGPT, Nav29 and TrialGPT. Organization profile.
@@ -7,6 +8,7 @@
 - Topics: `ai`, `ai4good`, `ai4health`, `fair-data`, `fhir`, `foundation29`, `genomics`, `patient-data`, `rare-disease`, `rare-variant-analysis`
 - Deployed at: http://www.foundation29.org/
 - Default branch: `master` (protected: changes only through pull requests)
+
 <!-- agents-md:end overview -->
 
 ## Project overview
@@ -14,9 +16,11 @@
 TODO(agent): in three to six bullets, explain what this project does, who uses it, and which other repositories, APIs or Azure services it talks to. Use the README and the code, not guesses.
 
 <!-- agents-md:begin commands -->
+
 ## Setup, build and test commands
 
 TODO(agent): this repository has no CI workflow, and no `package.json`, `requirements.txt`, `pyproject.toml` or `Dockerfile` at its root. Find out how to install, build and test it, write the commands here, and propose a CI workflow in the same pull request.
+
 <!-- agents-md:end commands -->
 
 ## Project structure and entry points
@@ -36,6 +40,7 @@ TODO(agent): note the conventions that the code follows and a linter does not en
 TODO(agent): explain how to add and run tests for a change, and what to check by hand when there are no automated tests.
 
 <!-- agents-md:begin common -->
+
 ## Working agreement (GitHub Flow)
 
 Every change follows the same flow, whether a person or an agent makes it, locally or in the cloud.
@@ -62,4 +67,5 @@ This file has two kinds of content:
 
 - **Blocks between `agents-md:begin` and `agents-md:end` markers** are generated from the repository settings and its CI workflow by [foundation29org/.github](https://github.com/foundation29org/.github). Do not edit them here: change the CI workflow or the template, and the next sync updates them.
 - **Sections marked `TODO(agent)`** are for whoever works on this repository next. If you are an AI agent and you find a `TODO(agent)` marker, explore the code, replace the marker with what you found, keep it short and factual, and include the change in your pull request. Do not invent anything you have not checked in the code.
+
 <!-- agents-md:end common -->
